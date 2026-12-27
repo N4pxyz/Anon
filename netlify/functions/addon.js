@@ -135,8 +135,8 @@ exports.handler = async (event) => {
     }
 
     const catalogMatch = path.match(
-      /catalog\/series\/([^/]+)\.json$/
-    );
+  /catalog\/series\/(.+)\.json$/
+);
 
     if (catalogMatch) {
       const catalogParts = catalogMatch[1].split("/");
